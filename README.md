@@ -58,7 +58,7 @@ This project demonstrates Python scripting skills applied to cloud infrastructur
 
 ## Project Structure
 ```
-AZURE-PYTHON-MONITOR/
+azure-resource-monitor/
 ├── monitor.py          # Main monitoring script
 ├── .env                # Azure + Anthropic credentials (not committed)
 ├── .gitignore
@@ -81,8 +81,8 @@ AZURE-PYTHON-MONITOR/
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YanisRamy/AZURE-PYTHON-MONITOR.git
-cd AZURE-PYTHON-MONITOR
+git clone https://github.com/YanisRamy/azure-resource-monitor.git
+cd azure-resource-monitor
 ```
 
 ### 2. Create virtual environment
